@@ -41,6 +41,7 @@ const githubOrganization = new GithubOrganization({
     'create-ember-app',
     'ember-addon-output',
     'ember-ajax',
+    'ember-app-blueprint',
     'ember-build-utilities',
     'ember-cli',
     'ember-cli-add-template-compiler-to-package',
